@@ -1,0 +1,156 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1828
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xce8
+load:0x403cb700,len:0x2eb8
+entry 0x403c8918
+[0;32mI (27) boot: ESP-IDF v5.3.5-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  4 2026 09:41:01[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v0.2[0m
+[0;32mI (34) boot: efuse block revision: v1.4[0m
+[0;32mI (39) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0b880h ( 47232) map[0m
+[0;32mI (113) esp_image: segment 1: paddr=0001b8a8 vaddr=3fc92f00 size=02f18h ( 12056) load[0m
+[0;32mI (116) esp_image: segment 2: paddr=0001e7c8 vaddr=40374000 size=01850h (  6224) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1ad1ch (109852) map[0m
+[0;32mI (150) esp_image: segment 4: paddr=0003ad44 vaddr=40375850 size=0d678h ( 54904) load[0m
+[0;32mI (168) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (168) boot: Disabling RNG early entropy source...[0m
+[0;32mI (180) cpu_start: Multicore app[0m
+[0;32mI (189) cpu_start: Pro cpu start user code[0m
+[0;32mI (189) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (190) app_init: Application information:[0m
+[0;32mI (192) app_init: Project name:     mms-code[0m
+[0;32mI (197) app_init: App version:      6c14094-dirty[0m
+[0;32mI (203) app_init: Compile time:     Dec  4 2026 09:39:05[0m
+[0;32mI (209) app_init: ELF file SHA256:  47a714801...[0m
+[0;32mI (214) app_init: ESP-IDF:          v5.3.5-dirty[0m
+[0;32mI (219) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (224) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (229) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (234) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (241) heap_init: At 3FC96720 len 00052FF0 (331 KiB): RAM[0m
+[0;32mI (247) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (253) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (259) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (267) spi_flash: detected chip: boya[0m
+[0;32mI (270) spi_flash: flash io: dio[0m
+[0;33mW (274) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (287) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (294) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (302) main_task: Started on CPU0[0m
+[0;32mI (322) main_task: Calling app_main()[0m
+[0;32mI (322) gpio: GPIO[40]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (322) gpio: GPIO[16]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:3 [0m
+[0;32mI (332) gpio: GPIO[41]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (342) gpio: GPIO[17]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:3 [0m
+[0;32mI (352) gpio: GPIO[42]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (362) gpio: GPIO[18]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:3 [0m
+[0;32mI (372) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (382) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;33mW (442) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (442) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+[0;33mW (1492) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (1492) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+[0;33mW (2542) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (2542) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+[0;33mW (3592) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (3592) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=12.5 cm | U3=NA | IMU: NA
+U1=NA | U2=14.9 cm | U3=NA | IMU: NA
+U1=NA | U2=7.5 cm | U3=NA | IMU: NA
+[0;33mW (4642) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (4642) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=6.2 cm | U3=NA | IMU: NA
+U1=NA | U2=9.5 cm | U3=NA | IMU: NA
+U1=NA | U2=31.9 cm | U3=NA | IMU: NA
+U1=NA | U2=37.8 cm | U3=NA | IMU: NA
+[0;33mW (5692) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (5692) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=51.1 cm | U3=NA | IMU: NA
+U1=NA | U2=51.1 cm | U3=NA | IMU: NA
+U1=NA | U2=52.8 cm | U3=NA | IMU: NA
+[0;33mW (6742) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (6742) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=51.1 cm | U3=NA | IMU: NA
+U1=NA | U2=66.7 cm | U3=NA | IMU: NA
+U1=NA | U2=51.1 cm | U3=NA | IMU: NA
+U1=NA | U2=73.3 cm | U3=NA | IMU: NA
+[0;33mW (7792) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (7792) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=16.9 cm | U3=NA | IMU: NA
+U1=NA | U2=16.9 cm | U3=NA | IMU: NA
+U1=NA | U2=16.9 cm | U3=NA | IMU: NA
+U1=NA | U2=16.9 cm | U3=NA | IMU: NA
+[0;33mW (8842) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (8842) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=13.9 cm | U3=NA | IMU: NA
+U1=NA | U2=13.9 cm | U3=NA | IMU: NA
+U1=NA | U2=13.9 cm | U3=NA | IMU: NA
+[0;33mW (9892) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (9892) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=13.9 cm | U3=NA | IMU: NA
+U1=NA | U2=16.2 cm | U3=NA | IMU: NA
+U1=NA | U2=16.2 cm | U3=NA | IMU: NA
+U1=NA | U2=26.3 cm | U3=NA | IMU: NA
+[0;33mW (10942) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (10942) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=23.3 cm | U3=NA | IMU: NA
+U1=NA | U2=23.3 cm | U3=NA | IMU: NA
+U1=NA | U2=12.2 cm | U3=NA | IMU: NA
+U1=NA | U2=12.2 cm | U3=NA | IMU: NA
+[0;33mW (11992) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (11992) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=12.2 cm | U3=NA | IMU: NA
+U1=NA | U2=12.5 cm | U3=NA | IMU: NA
+U1=NA | U2=13.9 cm | U3=NA | IMU: NA
+[0;33mW (13042) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (13042) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=6.2 cm | U3=NA | IMU: NA
+U1=NA | U2=9.8 cm | U3=NA | IMU: NA
+U1=NA | U2=15.2 cm | U3=NA | IMU: NA
+U1=NA | U2=16.2 cm | U3=NA | IMU: NA
+[0;33mW (14092) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (14092) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=9.5 cm | U3=NA | IMU: NA
+U1=NA | U2=16.9 cm | U3=NA | IMU: NA
+U1=NA | U2=9.1 cm | U3=NA | IMU: NA
+[0;33mW (15142) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (15142) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=10.5 cm | U3=NA | IMU: NA
+U1=NA | U2=10.5 cm | U3=NA | IMU: NA
+U1=NA | U2=10.5 cm | U3=NA | IMU: NA
+U1=NA | U2=10.5 cm | U3=NA | IMU: NA
+[0;33mW (16192) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (16192) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=10.5 cm | U3=NA | IMU: NA
+U1=NA | U2=10.5 cm | U3=NA | IMU: NA
+U1=NA | U2=NA | U3=NA | IMU: NA
+[0;33mW (17242) MPU6050: WHO_AM_I=0x70, expected 0x68[0m
+[0;33mW (17242) MPU6050: ESP_ERR_INVALID_RESPONSE; retrying in 1 s[0m
+U1=NA | U2=9.1 cm | U3=NA | IMU: NA

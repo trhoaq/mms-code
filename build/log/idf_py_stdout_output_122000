@@ -1,0 +1,804 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1828
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xce8
+load:0x403cb700,len:0x2eb8
+entry 0x403c8918
+[0;32mI (27) boot: ESP-IDF v5.3.5-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  4 2026 09:41:01[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v0.2[0m
+[0;32mI (34) boot: efuse block revision: v1.4[0m
+[0;32mI (39) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (48) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (53) boot: Enabling RNG early entropy source...[0m
+[0;32mI (58) boot: Partition Table:[0m
+[0;32mI (62) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (69) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (84) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (96) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=1b4fch (111868) map[0m
+[0;32mI (125) esp_image: segment 1: paddr=0002b524 vaddr=3fc9a900 size=04af4h ( 19188) load[0m
+[0;32mI (129) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=86340h (549696) map[0m
+[0;32mI (231) esp_image: segment 3: paddr=000b6368 vaddr=3fc9f3f4 size=003fch (  1020) load[0m
+[0;32mI (231) esp_image: segment 4: paddr=000b676c vaddr=40374000 size=16810h ( 92176) load[0m
+[0;32mI (266) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (266) boot: Disabling RNG early entropy source...[0m
+[0;32mI (278) cpu_start: Multicore app[0m
+[0;32mI (287) cpu_start: Pro cpu start user code[0m
+[0;32mI (287) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (288) app_init: Application information:[0m
+[0;32mI (290) app_init: Project name:     mms-code[0m
+[0;32mI (295) app_init: App version:      6c14094-dirty[0m
+[0;32mI (301) app_init: Compile time:     Dec  4 2026 09:39:05[0m
+[0;32mI (307) app_init: ELF file SHA256:  86bc859d6...[0m
+[0;32mI (312) app_init: ESP-IDF:          v5.3.5-dirty[0m
+[0;32mI (317) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (322) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (327) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (332) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (339) heap_init: At 3FCA3498 len 00046278 (280 KiB): RAM[0m
+[0;32mI (345) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (351) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (357) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (365) spi_flash: detected chip: boya[0m
+[0;32mI (368) spi_flash: flash io: dio[0m
+[0;33mW (372) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (386) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (392) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (400) main_task: Started on CPU0[0m
+[0;32mI (420) main_task: Calling app_main()[0m
+[0;32mI (430) pp: pp rom version: e7ae62f[0m
+[0;32mI (430) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (440) wifi:wifi driver task: 3fcb1f58, prio:23, stack:6656, core=0[0m
+[0;32mI (440) wifi:wifi firmware version: 18db208[0m
+[0;32mI (440) wifi:wifi certification version: v7.0[0m
+[0;32mI (440) wifi:config NVS flash: enabled[0m
+[0;32mI (450) wifi:config nano formating: disabled[0m
+[0;32mI (450) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (460) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (460) wifi:Init management short buffer num: 32[0m
+[0;32mI (470) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (470) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (470) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (480) wifi:Init static rx buffer num: 10[0m
+[0;32mI (480) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (490) wifi_init: rx ba win: 6[0m
+[0;32mI (490) wifi_init: accept mbox: 6[0m
+[0;32mI (490) wifi_init: tcpip mbox: 32[0m
+[0;32mI (500) wifi_init: udp mbox: 6[0m
+[0;32mI (500) wifi_init: tcp mbox: 6[0m
+[0;32mI (500) wifi_init: tcp tx win: 5760[0m
+[0;32mI (510) wifi_init: tcp rx win: 5760[0m
+[0;32mI (510) wifi_init: tcp mss: 1440[0m
+[0;32mI (520) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (520) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (530) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (530) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (580) wifi:mode : sta (d8:85:ac:cb:8a:a8)[0m
+[0;32mI (580) wifi:enable tsf[0m
+[0;32mI (580) gpio: GPIO[42]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (580) gpio: GPIO[16]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:3 [0m
+[0;32mI (590) gpio: GPIO[41]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (600) gpio: GPIO[17]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:3 [0m
+[0;32mI (610) gpio: GPIO[40]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (620) gpio: GPIO[18]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:3 [0m
+[0;32mI (630) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (640) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+U1=4.9 cm | U2=194.3 cm | U3=NA | IMU: Gx=-3.89 Gy=0.40 Gz=-1.05 deg/s
+U1=4.9 cm | U2=338.8 cm | U3=NA | IMU: Gx=-3.71 Gy=0.32 Gz=-1.28 deg/s
+[0;32mI (1410) wifi:new:<7,0>, old:<1,0>, ap:<255,255>, sta:<7,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1410) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1410) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1420) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1440) wifi:connected with Le Sang, aid = 12, channel 7, BW20, bssid = 68:9e:29:ab:eb:d6[0m
+[0;32mI (1440) wifi:security: WPA2-PSK, phy: bgn, rssi: -21[0m
+[0;32mI (1450) wifi:pm start, type: 1[0m
+
+[0;32mI (1450) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1460) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1470) wifi:<ba-add>idx:0 (ifx:0, 68:9e:29:ab:eb:d6), tid:0, ssn:2, winSize:64[0m
+[0;32mI (1530) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-2.41 Gy=-1.16 Gz=-0.04 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.40 Gy=0.02 Gz=-0.72 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.35 Gy=0.35 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.59 Gy=0.45 Gz=-0.96 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.62 Gy=0.44 Gz=-1.22 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.78 Gy=0.96 Gz=-0.86 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.54 Gy=0.11 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.48 Gy=0.09 Gz=-1.12 deg/s
+U1=4.9 cm | U2=193.1 cm | U3=NA | IMU: Gx=-3.65 Gy=0.67 Gz=-0.86 deg/s
+U1=4.9 cm | U2=92.9 cm | U3=NA | IMU: Gx=-3.45 Gy=0.07 Gz=-0.88 deg/s
+U1=4.9 cm | U2=193.9 cm | U3=NA | IMU: Gx=-3.63 Gy=0.42 Gz=-1.01 deg/s
+[0;32mI (4470) esp_netif_handlers: sta ip: 192.168.1.124, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (4470) NET_LOG: IP=192.168.1.124 TCP/UDP port=5000[0m
+[0;32mI (4470) NET_LOG: TCP log server listening on port 5000[0m
+U1=4.9 cm | U2=92.1 cm | U3=NA | IMU: Gx=-3.63 Gy=0.16 Gz=-0.83 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.39 Gy=0.09 Gz=-0.96 deg/s
+U1=4.9 cm | U2=88.2 cm | U3=NA | IMU: Gx=-3.39 Gy=-0.16 Gz=-0.84 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.73 Gy=0.06 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.49 Gy=0.21 Gz=-0.82 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=-0.16 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.49 Gy=0.25 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.37 Gy=0.10 Gz=-1.15 deg/s
+U1=4.9 cm | U2=91.2 cm | U3=NA | IMU: Gx=-3.86 Gy=0.54 Gz=-1.21 deg/s
+U1=4.9 cm | U2=89.0 cm | U3=NA | IMU: Gx=-3.53 Gy=0.37 Gz=-1.15 deg/s
+U1=4.9 cm | U2=89.4 cm | U3=NA | IMU: Gx=-3.30 Gy=0.44 Gz=-1.03 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.55 Gy=0.24 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.27 Gy=0.73 Gz=-1.01 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.60 Gy=0.12 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.61 Gy=0.44 Gz=-1.35 deg/s
+U1=4.9 cm | U2=89.9 cm | U3=NA | IMU: Gx=-3.44 Gy=0.30 Gz=-1.24 deg/s
+U1=4.9 cm | U2=93.0 cm | U3=NA | IMU: Gx=-3.61 Gy=0.41 Gz=-0.83 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.24 Gy=0.23 Gz=-1.05 deg/s
+U1=4.9 cm | U2=89.1 cm | U3=NA | IMU: Gx=-3.32 Gy=0.31 Gz=-1.22 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.50 Gy=0.39 Gz=-0.71 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.22 Gy=0.50 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.62 Gy=-0.14 Gz=-1.01 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.43 Gy=0.05 Gz=-1.02 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.34 Gy=-0.85 Gz=-1.33 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.52 Gy=0.14 Gz=-0.98 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.50 Gy=0.25 Gz=-1.17 deg/s
+U1=4.9 cm | U2=17.2 cm | U3=NA | IMU: Gx=-3.37 Gy=0.30 Gz=-1.27 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.51 Gy=-0.45 Gz=-0.94 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.52 Gy=0.76 Gz=-1.00 deg/s
+U1=4.9 cm | U2=192.2 cm | U3=NA | IMU: Gx=-3.65 Gy=0.35 Gz=-1.15 deg/s
+U1=4.9 cm | U2=218.8 cm | U3=NA | IMU: Gx=-3.32 Gy=0.46 Gz=-1.20 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.35 Gy=0.18 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.63 Gy=0.42 Gz=-0.94 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=0.53 Gz=-0.90 deg/s
+U1=4.9 cm | U2=12.1 cm | U3=NA | IMU: Gx=-3.97 Gy=-0.18 Gz=-1.19 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.57 Gy=0.73 Gz=-1.36 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.21 Gy=0.34 Gz=-1.09 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.25 Gy=0.08 Gz=-1.22 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.56 Gy=0.34 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.51 Gy=0.18 Gz=-1.05 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.95 Gy=0.18 Gz=-0.89 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.74 Gy=0.57 Gz=-1.28 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.40 Gy=0.25 Gz=-0.89 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.50 Gy=-0.15 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.30 Gy=0.56 Gz=-0.95 deg/s
+U1=4.9 cm | U2=89.4 cm | U3=NA | IMU: Gx=-3.67 Gy=0.64 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=0.44 Gz=-1.19 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-2.74 Gy=1.32 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-2.41 Gy=1.50 Gz=-1.15 deg/s
+U1=4.9 cm | U2=192.6 cm | U3=NA | IMU: Gx=-3.82 Gy=0.34 Gz=-1.02 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.37 Gy=0.16 Gz=-0.93 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.69 Gy=0.11 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.52 Gy=-0.15 Gz=-0.69 deg/s
+U1=4.9 cm | U2=193.2 cm | U3=NA | IMU: Gx=-3.55 Gy=-0.72 Gz=-1.21 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.36 Gy=0.27 Gz=-0.96 deg/s
+U1=4.9 cm | U2=97.3 cm | U3=NA | IMU: Gx=-3.50 Gy=0.98 Gz=-1.27 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.37 Gy=0.59 Gz=-0.84 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.32 Gy=0.40 Gz=-0.94 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.62 Gy=0.47 Gz=-0.87 deg/s
+U1=4.9 cm | U2=193.9 cm | U3=NA | IMU: Gx=-3.48 Gy=0.29 Gz=-0.91 deg/s
+U1=4.9 cm | U2=193.9 cm | U3=NA | IMU: Gx=-3.45 Gy=0.11 Gz=-0.80 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.55 Gy=0.34 Gz=-0.69 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.46 Gy=0.01 Gz=-1.09 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.26 Gy=0.43 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.46 Gy=0.31 Gz=-0.90 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.75 Gy=-0.54 Gz=-1.02 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.61 Gy=-0.01 Gz=-0.85 deg/s
+U1=4.9 cm | U2=193.5 cm | U3=NA | IMU: Gx=-3.63 Gy=0.27 Gz=-1.13 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.54 Gy=0.27 Gz=-0.98 deg/s
+U1=4.9 cm | U2=192.2 cm | U3=NA | IMU: Gx=-3.50 Gy=0.53 Gz=-0.79 deg/s
+U1=4.9 cm | U2=95.1 cm | U3=NA | IMU: Gx=-3.71 Gy=0.44 Gz=-0.85 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.46 Gy=0.21 Gz=-1.03 deg/s
+U1=4.9 cm | U2=193.5 cm | U3=NA | IMU: Gx=-3.23 Gy=0.19 Gz=-1.11 deg/s
+U1=4.9 cm | U2=93.3 cm | U3=NA | IMU: Gx=-2.89 Gy=0.50 Gz=-1.19 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.21 Gy=1.22 Gz=-1.31 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.56 Gy=0.05 Gz=-0.90 deg/s
+U1=4.9 cm | U2=220.5 cm | U3=NA | IMU: Gx=-3.40 Gy=0.63 Gz=-0.79 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=0.08 Gz=-1.12 deg/s
+U1=4.9 cm | U2=193.5 cm | U3=NA | IMU: Gx=-3.33 Gy=0.22 Gz=-0.86 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.46 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.67 Gy=0.37 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.19 Gz=-1.05 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.63 Gy=0.10 Gz=-1.16 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.42 Gy=0.21 Gz=-1.33 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.57 Gy=0.27 Gz=-1.03 deg/s
+U1=4.8 cm | U2=NA | U3=NA | IMU: Gx=-3.41 Gy=0.25 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.64 Gy=0.07 Gz=-0.94 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.23 Gy=0.33 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.73 Gy=0.14 Gz=-0.68 deg/s
+U1=4.9 cm | U2=93.4 cm | U3=NA | IMU: Gx=-3.57 Gy=-0.11 Gz=-1.20 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.60 Gy=0.60 Gz=-1.09 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.76 Gy=1.60 Gz=-1.03 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.98 Gy=0.02 Gz=-1.00 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=0.26 Gz=-0.96 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.13 Gy=0.37 Gz=-0.93 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.31 Gy=0.40 Gz=-0.91 deg/s
+U1=4.9 cm | U2=97.3 cm | U3=NA | IMU: Gx=-3.74 Gy=0.37 Gz=-1.09 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.50 Gy=0.14 Gz=-1.23 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.50 Gy=-0.08 Gz=-0.82 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.66 Gy=0.02 Gz=-0.85 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.55 Gy=0.92 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.38 Gy=0.60 Gz=-0.73 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.54 Gy=0.18 Gz=-1.18 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.60 Gy=0.45 Gz=-1.08 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.74 Gy=0.01 Gz=-0.98 deg/s
+U1=5.2 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.20 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=-0.30 Gz=-1.21 deg/s
+U1=4.9 cm | U2=89.4 cm | U3=NA | IMU: Gx=-3.55 Gy=1.52 Gz=-1.02 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.55 Gy=-0.19 Gz=-0.95 deg/s
+U1=4.9 cm | U2=70.7 cm | U3=NA | IMU: Gx=-3.67 Gy=0.31 Gz=-0.77 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.26 Gy=0.09 Gz=-1.21 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.10 Gy=0.39 Gz=-1.18 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=-0.27 Gz=-0.87 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.82 Gy=0.26 Gz=-1.31 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.72 Gy=0.44 Gz=-1.04 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=0.36 Gz=-1.24 deg/s
+U1=4.9 cm | U2=12.1 cm | U3=NA | IMU: Gx=-3.32 Gy=0.08 Gz=-1.24 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.40 Gz=-1.19 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=1.05 Gz=-0.89 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.64 Gy=0.10 Gz=-0.88 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.68 Gy=0.28 Gz=-1.20 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.58 Gy=0.16 Gz=-1.21 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.36 Gy=0.20 Gz=-1.03 deg/s
+U1=4.9 cm | U2=12.1 cm | U3=NA | IMU: Gx=-3.49 Gy=0.47 Gz=-1.10 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.58 Gy=0.37 Gz=-0.73 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.32 Gy=-0.22 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.62 Gy=0.32 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.42 Gy=0.15 Gz=-0.90 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.38 Gy=0.05 Gz=-1.08 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.49 Gy=0.05 Gz=-0.91 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.17 Gy=0.46 Gz=-0.70 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=-0.74 Gz=-0.97 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.36 Gy=0.53 Gz=-1.24 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=0.21 Gz=-0.86 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.52 Gy=0.13 Gz=-0.93 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.66 Gy=0.35 Gz=-0.89 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.49 Gy=0.29 Gz=-1.18 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.13 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.52 Gy=0.49 Gz=-0.90 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.27 Gy=0.37 Gz=-1.22 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.32 Gy=0.10 Gz=-1.01 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.33 Gy=0.30 Gz=-1.06 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.70 Gy=0.18 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.23 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.20 Gy=0.70 Gz=-0.97 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.39 Gy=0.27 Gz=-1.18 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=0.63 Gz=-0.91 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.45 Gy=0.44 Gz=-1.00 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.70 Gy=0.06 Gz=-0.80 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.69 Gy=0.29 Gz=-1.09 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.28 Gy=-0.22 Gz=-1.28 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.30 Gy=0.41 Gz=-0.91 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=0.00 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.77 Gy=0.07 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.25 Gz=-0.91 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.58 Gy=0.03 Gz=-0.99 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.37 Gy=0.29 Gz=-0.76 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.26 Gy=-0.11 Gz=-1.19 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.66 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.49 Gy=0.19 Gz=-1.01 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.76 Gy=0.63 Gz=-0.82 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.24 Gy=0.08 Gz=-0.91 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.43 Gy=0.87 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.17 Gy=0.22 Gz=-0.82 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.18 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.28 Gy=0.34 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.56 Gy=0.19 Gz=-1.29 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.63 Gy=0.24 Gz=-0.97 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.33 Gz=-1.08 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.69 Gy=0.45 Gz=-0.74 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.60 Gy=0.29 Gz=-0.89 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.24 Gy=0.47 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.57 Gy=0.29 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.33 Gy=-0.60 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.34 Gy=0.51 Gz=-0.85 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.35 Gy=0.15 Gz=-1.13 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.62 Gy=0.21 Gz=-0.69 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.63 Gy=-0.03 Gz=-1.08 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.58 Gy=0.25 Gz=-0.99 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=0.23 Gz=-1.27 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.43 Gy=0.24 Gz=-1.21 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.38 Gy=0.18 Gz=-0.96 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.61 Gy=0.45 Gz=-0.97 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.73 Gy=-0.02 Gz=-0.86 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.53 Gy=0.18 Gz=-1.02 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.53 Gy=0.20 Gz=-0.99 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.33 Gy=0.18 Gz=-0.87 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.50 Gy=0.08 Gz=-0.87 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.24 Gy=0.23 Gz=-1.14 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.37 Gy=0.14 Gz=-1.11 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.61 Gy=0.31 Gz=-1.15 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.56 Gy=1.23 Gz=-1.26 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.69 Gy=0.75 Gz=-1.31 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.44 Gy=0.25 Gz=-1.08 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.69 Gy=-1.28 Gz=-1.24 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.24 Gy=0.47 Gz=-0.63 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.73 Gy=2.89 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.42 Gy=0.14 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.51 Gy=0.26 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=-0.02 Gz=-1.27 deg/s
+U1=4.9 cm | U2=12.1 cm | U3=NA | IMU: Gx=-3.31 Gy=0.27 Gz=-1.08 deg/s
+U1=4.9 cm | U2=93.8 cm | U3=NA | IMU: Gx=-3.56 Gy=0.13 Gz=-0.82 deg/s
+U1=4.9 cm | U2=12.1 cm | U3=NA | IMU: Gx=-3.37 Gy=0.39 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.59 Gy=0.46 Gz=-1.34 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=0.34 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.73 Gy=0.33 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.19 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.62 Gy=0.21 Gz=-1.21 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.28 Gy=0.40 Gz=-1.06 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.78 Gy=0.06 Gz=-0.77 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.58 Gy=0.51 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.10 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.36 Gy=0.44 Gz=-0.85 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.31 Gy=0.19 Gz=-1.21 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.54 Gy=0.18 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.41 Gy=0.27 Gz=-0.81 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.57 Gy=0.24 Gz=-1.10 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.23 Gy=0.30 Gz=-0.85 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.37 Gy=0.16 Gz=-0.82 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.83 Gy=0.08 Gz=-0.89 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.28 Gy=0.10 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-4.03 Gy=0.12 Gz=-1.22 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.67 Gy=0.32 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.29 Gz=-0.71 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.08 Gz=-1.02 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=-0.34 Gz=-1.20 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.32 Gy=0.20 Gz=-0.78 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.54 Gy=0.32 Gz=-1.08 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.53 Gy=0.10 Gz=-1.12 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.60 Gz=-1.02 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.44 Gy=0.09 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.35 Gy=0.34 Gz=-0.96 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.38 Gy=0.35 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.30 Gy=0.19 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.18 Gy=0.04 Gz=-1.10 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.43 Gy=0.09 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=-0.02 Gz=-0.89 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.33 Gy=0.45 Gz=-1.03 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.58 Gy=0.19 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.67 Gy=0.38 Gz=-1.03 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.66 Gy=0.35 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.23 Gy=0.31 Gz=-1.09 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.41 Gy=0.26 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.73 Gy=0.31 Gz=-1.17 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.66 Gy=0.17 Gz=-1.12 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.41 Gy=0.33 Gz=-0.79 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.25 Gy=0.19 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.56 Gy=0.50 Gz=-1.09 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.44 Gy=0.13 Gz=-0.86 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.37 Gy=0.18 Gz=-1.01 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.43 Gy=0.05 Gz=-1.04 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.54 Gy=0.21 Gz=-0.79 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.56 Gy=0.32 Gz=-0.69 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=0.39 Gz=-0.91 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.39 Gy=0.18 Gz=-1.04 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.43 Gy=0.44 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.62 Gy=0.37 Gz=-0.90 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.62 Gy=0.34 Gz=-1.19 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.25 Gz=-1.13 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.62 Gy=0.24 Gz=-0.96 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.45 Gy=0.17 Gz=-1.27 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.46 Gy=0.32 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.50 Gy=0.31 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.44 Gy=0.21 Gz=-0.93 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=-0.08 Gz=-1.09 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.16 Gz=-1.01 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.45 Gy=0.27 Gz=-0.91 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.34 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.67 Gy=0.29 Gz=-1.12 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.63 Gy=0.42 Gz=-1.02 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.25 Gy=0.15 Gz=-1.12 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.36 Gy=0.11 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.39 Gy=0.36 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.59 Gz=-1.19 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=0.40 Gz=-1.06 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.19 Gz=-0.89 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.33 Gy=0.42 Gz=-0.88 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.35 Gy=0.01 Gz=-0.91 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.57 Gy=0.37 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.39 Gy=0.34 Gz=-0.93 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.24 Gy=0.19 Gz=-1.28 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.47 Gy=0.44 Gz=-0.94 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.06 Gz=-0.93 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.72 Gy=0.25 Gz=-1.04 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.34 Gy=0.35 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.48 Gy=0.40 Gz=-0.74 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.34 Gy=0.30 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.45 Gy=0.25 Gz=-1.03 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.51 Gz=-0.93 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.58 Gy=0.50 Gz=-1.13 deg/s
+U1=4.9 cm | U2=11.1 cm | U3=NA | IMU: Gx=-3.28 Gy=0.24 Gz=-1.08 deg/s
+U1=4.9 cm | U2=11.1 cm | U3=NA | IMU: Gx=-3.32 Gy=0.24 Gz=-0.90 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.35 Gy=0.36 Gz=-1.05 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.62 Gy=0.21 Gz=-0.89 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.51 Gy=0.48 Gz=-0.82 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.28 Gy=0.21 Gz=-0.97 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.75 Gy=0.08 Gz=-1.07 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.50 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.61 Gy=0.21 Gz=-0.87 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.25 Gy=0.39 Gz=-0.87 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.48 Gz=-1.14 deg/s
+U1=5.0 cm | U2=NA | U3=NA | IMU: Gx=-3.35 Gy=0.09 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=0.54 Gz=-0.89 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.31 Gy=0.34 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.30 Gy=0.20 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=-0.11 Gz=-1.02 deg/s
+U1=4.9 cm | U2=88.1 cm | U3=NA | IMU: Gx=-3.39 Gy=-0.86 Gz=-0.92 deg/s
+U1=4.9 cm | U2=93.3 cm | U3=NA | IMU: Gx=-3.52 Gy=0.24 Gz=-0.94 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.84 Gy=0.25 Gz=-1.06 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.54 Gy=0.37 Gz=-0.72 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.69 Gy=0.25 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.50 Gy=0.25 Gz=-0.73 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=0.37 Gz=-0.75 deg/s
+U1=4.9 cm | U2=91.2 cm | U3=NA | IMU: Gx=-3.48 Gy=0.87 Gz=-0.89 deg/s
+U1=4.9 cm | U2=91.2 cm | U3=NA | IMU: Gx=-3.34 Gy=0.22 Gz=-1.00 deg/s
+U1=4.9 cm | U2=94.3 cm | U3=NA | IMU: Gx=-3.33 Gy=0.14 Gz=-0.85 deg/s
+U1=4.9 cm | U2=93.8 cm | U3=NA | IMU: Gx=-3.41 Gy=0.42 Gz=-1.17 deg/s
+U1=4.9 cm | U2=93.8 cm | U3=NA | IMU: Gx=-3.03 Gy=0.34 Gz=-1.15 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.23 Gy=0.08 Gz=-1.11 deg/s
+U1=4.9 cm | U2=94.2 cm | U3=NA | IMU: Gx=-3.57 Gy=-0.71 Gz=-1.11 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.49 Gy=0.38 Gz=-0.99 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.36 Gy=0.38 Gz=-0.95 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.76 Gy=0.29 Gz=-0.98 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.65 Gy=0.28 Gz=-1.21 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.31 Gy=1.11 Gz=-1.05 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.51 Gy=-0.09 Gz=-0.97 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.67 Gy=0.95 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=0.71 Gz=-1.26 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.64 Gy=0.37 Gz=-0.81 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.83 Gy=-0.62 Gz=-1.22 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.41 Gy=0.31 Gz=-1.22 deg/s
+U1=4.9 cm | U2=91.6 cm | U3=NA | IMU: Gx=-3.53 Gy=0.05 Gz=-0.96 deg/s
+U1=4.9 cm | U2=93.8 cm | U3=NA | IMU: Gx=-3.42 Gy=0.51 Gz=-0.97 deg/s
+U1=4.9 cm | U2=90.7 cm | U3=NA | IMU: Gx=-3.44 Gy=-0.05 Gz=-1.02 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.25 Gy=0.41 Gz=-1.09 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.60 Gy=0.48 Gz=-1.06 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.59 Gy=0.10 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.45 Gy=0.39 Gz=-0.86 deg/s
+U1=4.9 cm | U2=89.0 cm | U3=NA | IMU: Gx=-3.56 Gy=0.37 Gz=-0.80 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.84 Gy=0.32 Gz=-1.06 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.60 Gy=0.24 Gz=-0.78 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.31 Gy=0.40 Gz=-0.81 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.66 Gy=0.18 Gz=-0.81 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.74 Gy=0.43 Gz=-0.89 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.24 Gy=0.52 Gz=-1.26 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.63 Gy=0.23 Gz=-1.14 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.51 Gy=0.37 Gz=-1.09 deg/s
+U1=4.9 cm | U2=93.8 cm | U3=NA | IMU: Gx=-3.51 Gy=0.17 Gz=-0.85 deg/s
+U1=4.9 cm | U2=93.4 cm | U3=NA | IMU: Gx=-3.46 Gy=0.36 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.37 Gy=0.30 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.69 Gy=0.14 Gz=-1.09 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.45 Gy=0.18 Gz=-0.93 deg/s
+U1=4.9 cm | U2=94.2 cm | U3=NA | IMU: Gx=-3.59 Gy=0.50 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.56 Gy=0.08 Gz=-1.07 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.56 Gy=0.27 Gz=-0.97 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.44 Gy=0.18 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-2.98 Gy=0.36 Gz=-0.90 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.56 Gy=0.19 Gz=-0.94 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.37 Gy=0.40 Gz=-1.03 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.32 Gy=-0.03 Gz=-0.94 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=0.31 Gz=-0.65 deg/s
+U1=4.9 cm | U2=87.7 cm | U3=NA | IMU: Gx=-3.63 Gy=0.60 Gz=-0.85 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.43 Gy=0.29 Gz=-1.09 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.56 Gy=0.39 Gz=-0.93 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.64 Gy=0.11 Gz=-0.95 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.27 Gy=0.23 Gz=-1.19 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=0.47 Gz=-1.03 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.18 Gy=0.29 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.40 Gy=0.31 Gz=-1.07 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.52 Gy=0.15 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.04 Gz=-1.14 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.27 Gy=0.26 Gz=-0.60 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.50 Gy=0.31 Gz=-0.70 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.43 Gz=-0.99 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.23 Gy=0.23 Gz=-1.07 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.42 Gy=0.10 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.46 Gy=0.48 Gz=-1.03 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.60 Gy=0.52 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.46 Gy=0.38 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.28 Gy=0.26 Gz=-0.83 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.17 Gz=-1.02 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.56 Gy=0.24 Gz=-1.00 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=0.31 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.27 Gy=0.37 Gz=-0.65 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.72 Gy=0.20 Gz=-0.77 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.34 Gy=0.36 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.20 Gy=0.02 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.70 Gy=0.33 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.24 Gy=-0.98 Gz=-1.35 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.73 Gy=-0.12 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.44 Gz=-0.66 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.64 Gy=0.44 Gz=-1.22 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.62 Gy=0.13 Gz=-1.00 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.48 Gz=-1.08 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.32 Gy=0.06 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.24 Gz=-0.97 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.42 Gy=-1.09 Gz=-1.01 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.49 Gy=-0.01 Gz=-0.85 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.29 Gy=0.36 Gz=-0.93 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.08 Gz=-1.08 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.53 Gy=0.13 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.04 Gz=-1.14 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.15 Gy=-0.15 Gz=-0.92 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.48 Gy=-0.01 Gz=-1.22 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.60 Gy=0.54 Gz=-1.02 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.23 Gy=0.95 Gz=-1.26 deg/s
+U1=4.9 cm | U2=16.9 cm | U3=NA | IMU: Gx=-3.47 Gy=0.20 Gz=-0.86 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.50 Gy=0.55 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.50 Gy=0.44 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.44 Gy=0.30 Gz=-1.08 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.51 Gy=0.44 Gz=-1.06 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.53 Gy=0.39 Gz=-0.73 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.50 Gy=0.34 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.27 Gy=0.39 Gz=-1.18 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.44 Gy=-0.13 Gz=-1.08 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.31 Gy=0.05 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.27 Gy=0.50 Gz=-1.00 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.56 Gy=0.40 Gz=-1.01 deg/s
+U1=4.9 cm | U2=10.9 cm | U3=NA | IMU: Gx=-3.47 Gy=-0.21 Gz=-1.20 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.45 Gy=0.40 Gz=-0.88 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.70 Gy=0.24 Gz=-1.08 deg/s
+U1=4.9 cm | U2=16.9 cm | U3=NA | IMU: Gx=-3.32 Gy=0.22 Gz=-0.96 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.60 Gy=0.15 Gz=-0.91 deg/s
+U1=4.9 cm | U2=16.9 cm | U3=NA | IMU: Gx=-3.47 Gy=0.33 Gz=-0.78 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.40 Gy=0.06 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.69 Gy=0.35 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.38 Gy=0.38 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.38 Gy=0.53 Gz=-0.82 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.65 Gy=0.31 Gz=-0.96 deg/s
+U1=4.9 cm | U2=9.4 cm | U3=NA | IMU: Gx=-3.36 Gy=0.47 Gz=-1.10 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.51 Gy=0.18 Gz=-0.96 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.04 Gz=-1.17 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.44 Gy=0.26 Gz=-0.98 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.36 Gy=0.53 Gz=-1.07 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.59 Gy=0.25 Gz=-1.02 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.37 Gy=0.24 Gz=-0.83 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.49 Gy=0.09 Gz=-1.17 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.31 Gy=0.24 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.50 Gy=0.24 Gz=-0.86 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.34 Gy=-0.02 Gz=-1.05 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.44 Gy=0.34 Gz=-1.04 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.13 Gy=0.26 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.27 Gy=0.26 Gz=-0.92 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.24 Gy=0.41 Gz=-1.10 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.42 Gy=0.37 Gz=-1.11 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.48 Gy=0.24 Gz=-1.10 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.47 Gy=0.67 Gz=-0.90 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.60 Gy=0.29 Gz=-1.28 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.69 Gy=0.34 Gz=-1.02 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.73 Gy=0.40 Gz=-1.01 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.42 Gy=0.47 Gz=-0.98 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.45 Gy=0.85 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=0.28 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=NA | IMU: Gx=-3.40 Gy=0.52 Gz=-0.86 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.58 Gy=0.30 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.46 Gy=0.22 Gz=-1.16 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.37 Gy=0.37 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.79 Gy=-0.04 Gz=-0.81 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.16 Gy=1.38 Gz=-0.95 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.63 Gy=0.61 Gz=-1.06 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.53 Gy=0.47 Gz=-1.09 deg/s
+U1=4.9 cm | U2=90.7 cm | U3=NA | IMU: Gx=-3.39 Gy=0.18 Gz=-0.80 deg/s
+U1=4.9 cm | U2=17.2 cm | U3=NA | IMU: Gx=-3.28 Gy=0.36 Gz=-0.87 deg/s
+U1=4.9 cm | U2=94.2 cm | U3=NA | IMU: Gx=-3.29 Gy=0.44 Gz=-0.88 deg/s
+U1=4.9 cm | U2=9.4 cm | U3=NA | IMU: Gx=-3.37 Gy=0.22 Gz=-0.70 deg/s
+U1=4.9 cm | U2=9.4 cm | U3=NA | IMU: Gx=-3.66 Gy=0.50 Gz=-0.88 deg/s
+U1=4.9 cm | U2=9.4 cm | U3=NA | IMU: Gx=-3.56 Gy=-0.57 Gz=-1.19 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.45 Gy=-0.25 Gz=-1.16 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=-0.84 Gz=-1.04 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.35 Gy=0.68 Gz=-1.73 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.11 Gy=0.69 Gz=-1.45 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.33 Gz=-0.97 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.37 Gy=0.21 Gz=-1.15 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.73 Gy=0.32 Gz=-1.25 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.55 Gy=0.39 Gz=-0.90 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.24 Gy=0.51 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=32.3 cm | IMU: Gx=-3.24 Gy=3.01 Gz=-0.96 deg/s
+U1=4.9 cm | U2=96.8 cm | U3=NA | IMU: Gx=-3.42 Gy=-0.07 Gz=-0.80 deg/s
+U1=4.9 cm | U2=NA | U3=32.2 cm | IMU: Gx=-3.59 Gy=0.39 Gz=-1.00 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.75 Gy=1.20 Gz=-0.63 deg/s
+U1=4.9 cm | U2=16.9 cm | U3=NA | IMU: Gx=-3.51 Gy=-0.01 Gz=-0.99 deg/s
+U1=4.9 cm | U2=16.9 cm | U3=NA | IMU: Gx=-3.69 Gy=5.35 Gz=-0.82 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.24 Gy=0.37 Gz=-1.01 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=-0.31 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.18 Gy=0.07 Gz=-0.91 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.66 Gz=-1.07 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.63 Gy=0.44 Gz=-1.20 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.49 Gy=0.25 Gz=-0.89 deg/s
+U1=4.9 cm | U2=16.8 cm | U3=NA | IMU: Gx=-3.58 Gy=0.51 Gz=-1.00 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.53 Gy=1.11 Gz=-0.95 deg/s
+U1=4.9 cm | U2=9.1 cm | U3=NA | IMU: Gx=-3.26 Gy=0.34 Gz=-1.15 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=32.0 cm | IMU: Gx=-3.07 Gy=0.27 Gz=-1.31 deg/s
+[0;33mW (132750) MPU6050: ESP_ERR_INVALID_STATE; retrying in 1 s[0m
+U1=4.9 cm | U2=NA | U3=NA | IMU: NA
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: NA
+U1=6.2 cm | U2=10.8 cm | U3=NA | IMU: NA
+U1=9.2 cm | U2=10.8 cm | U3=NA | IMU: NA
+[0;31mE (133750) i2c.master: i2c_master_transmit(1193): I2C transaction failed[0m
+[0;33mW (133750) MPU6050: ESP_ERR_INVALID_STATE; retrying in 1 s[0m
+U1=16.3 cm | U2=NA | U3=NA | IMU: NA
+U1=9.2 cm | U2=NA | U3=NA | IMU: NA
+U1=9.2 cm | U2=NA | U3=NA | IMU: NA
+U1=10.9 cm | U2=NA | U3=NA | IMU: NA
+U1=9.1 cm | U2=NA | U3=NA | IMU: Gx=-3.96 Gy=0.35 Gz=-1.23 deg/s
+U1=9.1 cm | U2=NA | U3=NA | IMU: Gx=-3.41 Gy=0.85 Gz=-0.79 deg/s
+U1=10.9 cm | U2=NA | U3=NA | IMU: Gx=-3.25 Gy=-0.32 Gz=-0.79 deg/s
+U1=9.2 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.60 Gz=0.77 deg/s
+U1=6.2 cm | U2=NA | U3=NA | IMU: Gx=-3.21 Gy=0.50 Gz=-1.17 deg/s
+U1=6.2 cm | U2=NA | U3=NA | IMU: Gx=-2.98 Gy=-0.95 Gz=-0.62 deg/s
+U1=6.2 cm | U2=NA | U3=NA | IMU: Gx=-3.54 Gy=0.53 Gz=-0.92 deg/s
+U1=6.2 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.23 Gz=-1.20 deg/s
+U1=6.2 cm | U2=NA | U3=NA | IMU: Gx=-4.12 Gy=-0.96 Gz=-2.82 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.10 Gy=0.30 Gz=-1.49 deg/s
+U1=4.9 cm | U2=NA | U3=29.1 cm | IMU: Gx=-3.51 Gy=0.28 Gz=-1.02 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=0.15 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.15 Gy=0.47 Gz=-1.07 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.40 Gy=0.18 Gz=-1.16 deg/s
+U1=4.9 cm | U2=NA | U3=27.2 cm | IMU: Gx=-3.53 Gy=0.37 Gz=-0.79 deg/s
+U1=4.9 cm | U2=NA | U3=27.7 cm | IMU: Gx=-3.37 Gy=0.24 Gz=-0.71 deg/s
+U1=4.9 cm | U2=124.8 cm | U3=NA | IMU: Gx=-3.39 Gy=0.50 Gz=-1.28 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.31 Gz=-1.03 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.33 Gy=0.61 Gz=-1.07 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.42 Gy=0.26 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.36 Gy=0.34 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.26 Gy=0.24 Gz=-0.85 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.63 Gy=0.12 Gz=-1.15 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.75 Gy=0.26 Gz=-1.10 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.60 Gy=0.59 Gz=-1.04 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.41 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.55 Gy=-0.55 Gz=-1.26 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.38 Gy=-0.11 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.31 Gy=0.30 Gz=-1.03 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-2.98 Gy=0.65 Gz=-1.00 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=0.46 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.63 Gy=0.37 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.59 Gy=0.37 Gz=-0.90 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.26 Gy=0.24 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.69 Gy=0.09 Gz=-1.05 deg/s
+U1=4.9 cm | U2=NA | U3=28.7 cm | IMU: Gx=-3.72 Gy=0.45 Gz=-0.89 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.45 Gy=0.25 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.24 Gy=0.43 Gz=-0.87 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.33 Gy=0.49 Gz=-0.81 deg/s
+U1=4.9 cm | U2=NA | U3=29.3 cm | IMU: Gx=-3.36 Gy=0.42 Gz=-1.06 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.13 Gy=0.53 Gz=-1.00 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.09 Gy=-0.06 Gz=-0.74 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.55 Gz=-1.40 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.52 Gy=0.70 Gz=-0.32 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.57 Gy=0.58 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=31.0 cm | IMU: Gx=-3.20 Gy=0.13 Gz=-1.03 deg/s
+U1=4.9 cm | U2=NA | U3=29.2 cm | IMU: Gx=-4.02 Gy=-0.34 Gz=-0.65 deg/s
+U1=3.6 cm | U2=NA | U3=NA | IMU: Gx=-3.05 Gy=-0.90 Gz=-1.31 deg/s
+U1=4.9 cm | U2=NA | U3=30.9 cm | IMU: Gx=-2.85 Gy=-0.64 Gz=-0.53 deg/s
+U1=4.9 cm | U2=NA | U3=30.1 cm | IMU: Gx=-3.53 Gy=0.23 Gz=-0.68 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.74 Gy=0.58 Gz=-0.86 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.54 Gz=-0.98 deg/s
+U1=3.6 cm | U2=190.4 cm | U3=NA | IMU: Gx=-3.65 Gy=1.47 Gz=-1.06 deg/s
+U1=3.6 cm | U2=NA | U3=NA | IMU: Gx=-3.57 Gy=0.38 Gz=-1.13 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.31 Gy=0.14 Gz=-1.00 deg/s
+U1=4.9 cm | U2=NA | U3=28.0 cm | IMU: Gx=-3.40 Gy=0.27 Gz=-1.07 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.28 Gy=0.51 Gz=-0.90 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.47 Gy=0.18 Gz=-1.03 deg/s
+U1=3.6 cm | U2=NA | U3=NA | IMU: Gx=-3.50 Gy=0.31 Gz=-1.12 deg/s
+U1=3.6 cm | U2=NA | U3=NA | IMU: Gx=-3.29 Gy=0.34 Gz=-1.02 deg/s
+U1=3.6 cm | U2=NA | U3=NA | IMU: Gx=-3.26 Gy=0.08 Gz=-0.82 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.70 Gy=0.31 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.45 Gy=0.34 Gz=-0.94 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.53 Gy=0.02 Gz=-1.00 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.25 Gy=0.30 Gz=-0.80 deg/s
+U1=4.9 cm | U2=194.7 cm | U3=30.4 cm | IMU: Gx=-2.95 Gy=-1.27 Gz=-0.80 deg/s
+U1=3.6 cm | U2=NA | U3=NA | IMU: Gx=-3.58 Gy=0.61 Gz=-1.01 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-4.37 Gy=-0.24 Gz=-4.06 deg/s
+U1=36.8 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.48 Gz=-0.26 deg/s
+U1=7.5 cm | U2=NA | U3=NA | IMU: Gx=-4.43 Gy=-0.08 Gz=-2.07 deg/s
+U1=14.9 cm | U2=NA | U3=28.1 cm | IMU: Gx=-3.32 Gy=-0.40 Gz=-0.48 deg/s
+U1=10.8 cm | U2=NA | U3=28.9 cm | IMU: Gx=-3.66 Gy=0.05 Gz=-1.18 deg/s
+U1=9.1 cm | U2=NA | U3=NA | IMU: Gx=-3.29 Gy=3.21 Gz=-1.27 deg/s
+U1=9.2 cm | U2=NA | U3=29.0 cm | IMU: Gx=-3.28 Gy=-0.54 Gz=-0.44 deg/s
+U1=16.9 cm | U2=NA | U3=28.5 cm | IMU: Gx=-2.56 Gy=-1.46 Gz=-0.46 deg/s
+U1=9.1 cm | U2=NA | U3=NA | IMU: Gx=-3.92 Gy=1.24 Gz=-1.24 deg/s
+U1=10.8 cm | U2=NA | U3=NA | IMU: Gx=-3.57 Gy=0.32 Gz=-1.04 deg/s
+U1=10.8 cm | U2=NA | U3=29.4 cm | IMU: Gx=-3.19 Gy=0.27 Gz=-1.33 deg/s
+U1=15.9 cm | U2=NA | U3=NA | IMU: Gx=-3.31 Gy=0.63 Gz=-1.10 deg/s
+U1=14.2 cm | U2=NA | U3=NA | IMU: Gx=-3.52 Gy=0.55 Gz=-0.87 deg/s
+U1=14.6 cm | U2=NA | U3=30.4 cm | IMU: Gx=-3.25 Gy=0.27 Gz=-0.79 deg/s
+U1=7.5 cm | U2=NA | U3=31.4 cm | IMU: Gx=-3.50 Gy=0.37 Gz=-0.76 deg/s
+U1=10.8 cm | U2=NA | U3=NA | IMU: Gx=-3.32 Gy=1.04 Gz=-0.94 deg/s
+U1=10.9 cm | U2=NA | U3=31.0 cm | IMU: Gx=-3.47 Gy=0.35 Gz=4.28 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.57 Gy=0.49 Gz=-1.64 deg/s
+U1=4.9 cm | U2=NA | U3=31.4 cm | IMU: Gx=-3.29 Gy=-0.02 Gz=-1.47 deg/s
+U1=4.9 cm | U2=NA | U3=30.5 cm | IMU: Gx=-3.32 Gy=0.37 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=30.5 cm | IMU: Gx=-3.22 Gy=0.24 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=30.6 cm | IMU: Gx=-3.31 Gy=0.43 Gz=-0.97 deg/s
+U1=4.9 cm | U2=NA | U3=29.7 cm | IMU: Gx=-3.61 Gy=0.50 Gz=-0.87 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.69 Gy=0.33 Gz=-0.93 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.36 Gy=0.32 Gz=-0.92 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.56 Gy=2.62 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-2.71 Gy=-0.63 Gz=-0.66 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.00 Gy=-0.41 Gz=-0.90 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.29 Gy=0.21 Gz=-1.41 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.40 Gy=0.27 Gz=-1.01 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.44 Gy=0.49 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.31 Gy=0.18 Gz=-1.04 deg/s
+U1=4.9 cm | U2=193.1 cm | U3=NA | IMU: Gx=-3.32 Gy=0.26 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.39 Gy=0.27 Gz=-1.23 deg/s
+U1=4.9 cm | U2=191.8 cm | U3=NA | IMU: Gx=-3.37 Gy=0.29 Gz=-1.05 deg/s
+U1=4.9 cm | U2=193.1 cm | U3=NA | IMU: Gx=-3.44 Gy=0.54 Gz=-1.08 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.56 Gy=0.30 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.28 Gy=-0.63 Gz=-1.09 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-4.00 Gy=0.41 Gz=-1.11 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.15 Gy=-0.34 Gz=-0.98 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.27 Gy=0.22 Gz=-1.00 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.41 Gy=0.17 Gz=-1.08 deg/s
+U1=4.9 cm | U2=193.1 cm | U3=NA | IMU: Gx=-3.65 Gy=0.56 Gz=-0.85 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.19 Gy=0.38 Gz=-1.01 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-4.18 Gy=2.13 Gz=-0.61 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.41 Gy=0.26 Gz=-0.74 deg/s
+U1=4.9 cm | U2=191.8 cm | U3=NA | IMU: Gx=-3.34 Gy=0.27 Gz=-1.05 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.34 Gy=0.52 Gz=-1.05 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.50 Gy=0.25 Gz=-0.90 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.33 Gy=0.39 Gz=-0.93 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.58 Gy=-0.15 Gz=-0.76 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.40 Gy=0.39 Gz=-0.89 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.59 Gy=0.86 Gz=-0.99 deg/s
+U1=4.9 cm | U2=16.2 cm | U3=NA | IMU: Gx=-3.76 Gy=-3.21 Gz=-1.37 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.81 Gy=0.42 Gz=-0.85 deg/s
+U1=4.9 cm | U2=17.2 cm | U3=NA | IMU: Gx=-3.50 Gy=0.27 Gz=-1.10 deg/s
+U1=4.9 cm | U2=11.5 cm | U3=NA | IMU: Gx=-3.67 Gy=0.44 Gz=-0.82 deg/s
+U1=4.9 cm | U2=16.9 cm | U3=NA | IMU: Gx=-3.44 Gy=0.27 Gz=-1.10 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.28 Gy=0.58 Gz=-1.18 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.13 Gy=1.05 Gz=-1.11 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.71 Gy=0.66 Gz=-1.04 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.56 Gy=1.21 Gz=-0.96 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.62 Gy=0.24 Gz=-0.89 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.49 Gy=0.51 Gz=-1.11 deg/s
+U1=4.9 cm | U2=26.8 cm | U3=NA | IMU: Gx=-3.29 Gy=0.61 Gz=-0.97 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.31 Gy=-0.09 Gz=-0.96 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.70 Gy=0.13 Gz=-1.03 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.37 Gy=0.07 Gz=-0.93 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.47 Gy=0.31 Gz=-0.92 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.61 Gy=1.00 Gz=-0.93 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.56 Gy=0.24 Gz=-0.96 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.60 Gy=-0.05 Gz=-1.05 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.24 Gy=0.39 Gz=-1.11 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.70 Gy=0.77 Gz=-0.78 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.45 Gy=1.19 Gz=-0.96 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.38 Gy=2.30 Gz=-0.69 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.22 Gy=0.18 Gz=-0.98 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.48 Gy=0.28 Gz=-0.97 deg/s
+U1=4.9 cm | U2=28.0 cm | U3=NA | IMU: Gx=-3.43 Gy=0.34 Gz=-0.78 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.44 Gy=0.60 Gz=-0.87 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.79 Gy=0.36 Gz=-0.92 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.46 Gy=0.60 Gz=-1.03 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.40 Gy=0.21 Gz=-0.79 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.84 Gy=0.35 Gz=-0.85 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.38 Gy=0.46 Gz=-0.95 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.37 Gy=0.36 Gz=-1.14 deg/s
+U1=4.9 cm | U2=28.0 cm | U3=NA | IMU: Gx=-3.47 Gy=0.30 Gz=-1.12 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.66 Gy=0.28 Gz=-0.84 deg/s
+U1=4.9 cm | U2=28.0 cm | U3=NA | IMU: Gx=-3.39 Gy=0.34 Gz=-1.06 deg/s
+U1=4.9 cm | U2=28.0 cm | U3=NA | IMU: Gx=-3.54 Gy=0.37 Gz=-0.93 deg/s
+U1=4.9 cm | U2=28.0 cm | U3=NA | IMU: Gx=-3.53 Gy=0.47 Gz=-1.05 deg/s
+U1=4.9 cm | U2=28.1 cm | U3=NA | IMU: Gx=-3.43 Gy=0.47 Gz=-1.12 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.54 Gy=0.65 Gz=-1.10 deg/s
+U1=4.9 cm | U2=28.1 cm | U3=NA | IMU: Gx=-3.36 Gy=0.53 Gz=-0.84 deg/s
+U1=4.9 cm | U2=28.9 cm | U3=NA | IMU: Gx=-3.34 Gy=0.31 Gz=-0.91 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.18 Gy=0.43 Gz=-1.02 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.40 Gy=0.02 Gz=-1.14 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.46 Gy=0.45 Gz=-1.13 deg/s
+U1=4.9 cm | U2=26.0 cm | U3=NA | IMU: Gx=-3.57 Gy=0.35 Gz=-1.10 deg/s
+U1=4.9 cm | U2=28.1 cm | U3=NA | IMU: Gx=-3.41 Gy=0.27 Gz=-0.96 deg/s
+U1=4.9 cm | U2=25.9 cm | U3=NA | IMU: Gx=-3.27 Gy=0.46 Gz=-1.07 deg/s
+U1=4.9 cm | U2=16.5 cm | U3=NA | IMU: Gx=-3.15 Gy=0.74 Gz=-0.85 deg/s
+U1=4.9 cm | U2=8.4 cm | U3=NA | IMU: Gx=-3.52 Gy=0.31 Gz=-0.82 deg/s
+U1=4.9 cm | U2=9.4 cm | U3=NA | IMU: Gx=-3.56 Gy=0.30 Gz=-0.87 deg/s
+U1=4.9 cm | U2=10.4 cm | U3=NA | IMU: Gx=-3.42 Gy=0.96 Gz=-0.92 deg/s
+U1=4.9 cm | U2=11.8 cm | U3=NA | IMU: Gx=-3.39 Gy=0.32 Gz=-1.14 deg/s
+U1=4.9 cm | U2=10.5 cm | U3=3.7 cm | IMU: Gx=-3.23 Gy=0.26 Gz=-0.89 deg/s
+U1=4.9 cm | U2=11.1 cm | U3=3.6 cm | IMU: Gx=-3.42 Gy=0.43 Gz=-1.02 deg/s
+U1=4.9 cm | U2=9.8 cm | U3=4.6 cm | IMU: Gx=-3.49 Gy=0.06 Gz=-0.95 deg/s
+U1=4.9 cm | U2=9.8 cm | U3=3.7 cm | IMU: Gx=-3.46 Gy=0.40 Gz=-1.16 deg/s
+U1=4.9 cm | U2=10.8 cm | U3=NA | IMU: Gx=-3.11 Gy=0.15 Gz=-1.12 deg/s
+U1=4.9 cm | U2=27.1 cm | U3=NA | IMU: Gx=-3.34 Gy=0.50 Gz=-0.95 deg/s
+U1=4.9 cm | U2=NA | U3=NA | IMU: Gx=-3.43 Gy=0.36 Gz=-0.98 deg/s
